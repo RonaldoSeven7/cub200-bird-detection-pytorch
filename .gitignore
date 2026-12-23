@@ -1,0 +1,19 @@
+# Datasets (download CUB-200-2011 separately)
+data/
+CUB_200_2011/
+
+# Generated outputs & model weights
+runs/
+outputs/
+*.pth
+*.pt
+final_results/single_predictions/
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store

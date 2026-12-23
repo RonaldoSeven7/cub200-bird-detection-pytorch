@@ -1,0 +1,2 @@
+﻿dataset_name,selected_classes,total_images,train_images,test_images,model,backbone,epochs,best_train_loss,final_train_loss,best_loc_acc_iou50,best_cls_top1_acc,best_det_acc_iou50_cls,final_loc_acc_iou50,final_cls_top1_acc,final_det_acc_iou50_cls,no_prediction_rate,device
+CUB_200_2011 selected 20 classes,20,1115,600,515,Faster R-CNN,ResNet50-FPN,10,0.1102543218185504,0.1102543218185504,0.9844660194174756,0.4407766990291262,0.4388349514563107,0.9805825242718448,0.4407766990291262,0.4388349514563107,0.0,cuda: NVIDIA GeForce RTX 4060 Laptop GPU
