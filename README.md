@@ -95,3 +95,13 @@ python 02predict.py
 - **框架与预训练权重**：PyTorch、torchvision 官方 `fasterrcnn_resnet50_fpn(weights="DEFAULT")`（不含第三方源码与权重）。
 - **数据集官方引用**：Wah, C., Branson, S., Welinder, P., Perona, P., & Belongie, S. (2011). *The Caltech-UCSD Birds-200-2011 Dataset*. Computation & Neural Systems Technical Report, CNS-TR-2011-001. 官方地址：<https://www.vision.caltech.edu/datasets/cub_200_2011/>（本仓库**不包含**任何原始或派生鸟类图像）。
 - **许可证状态**：待本人最终确认授权方式后补充 `LICENSE` 文件。
+
+## English Summary
+
+- **Overview**: A PyTorch Faster R-CNN training, validation, and single-image prediction pipeline trained on a **20-class subset of CUB-200-2011** (not the full 200-class dataset).
+- **Reported Subset Metrics** (from clean historical logs, **not standard COCO mAP**):
+  - Best localization accuracy: `98.45%`
+  - Classification Top-1 accuracy: `44.08%`
+  - Joint detection accuracy: `43.88%`
+- **Transparency & Limitations**: Raw CUB-200-2011 images, trained checkpoints, and bird-photo collages are excluded. The official test split doubles as the validation split in the historical experiment, which is disclosed as an evaluation limitation.
+- **Future Work**: Add standard `torchmetrics` / `pycocotools` mAP evaluation, introduce a separate validation split, and extend experiments toward the full 200 classes.
